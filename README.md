@@ -1,16 +1,19 @@
-Poker Game (Python)
+# Poker Game (Python)
 
-Description
-This project simulates a poker game using object-oriented programming.
+## Description
+This project is a poker game simulation built using Python and object-oriented programming.
 
-Features
-- Card and deck system
+It includes full hand evaluation logic and supports multiple players.
+
+## Features
+- Deck and card system
 - Multiple players
-- Hand evaluation (pair, flush, straight, etc.)
-- Winner determination logic
+- Hand ranking (pair, flush, straight, full house, etc.)
+- Winner determination with tie-breaking logic
 
-Technologies
+## Technologies
 - Python
+- Object-Oriented Programming (OOP)
 
-How to run
+## How to run
 python main.py
